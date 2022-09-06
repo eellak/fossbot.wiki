@@ -6,7 +6,7 @@ The goal of the project was to extend the low-cost DIY robot kit for educators a
 
 # Complete instructions for FossBot - DIY Robot Kit 
 - [Printing and assembly instructions](https://github.com/eellak/fossbot/blob/master/electronics_instructions/draft_instructions.pdf)
-
+- Expert users
 
 # How did I contribute to the project during GSoC 
 - Update of the Core library (Backend code) for controlling the robot with respect to new sensors
