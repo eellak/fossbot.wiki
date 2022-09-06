@@ -20,5 +20,5 @@ The goal of the project was to extend the low-cost DIY robot kit for educators a
 - Iraklis Varlamis
 - [Christos Chronis](https://github.com/chronis10)
 
-$ Organization
- Open Technologies Alliance - GFOSS
+# Organization
+- Open Technologies Alliance - GFOSS
