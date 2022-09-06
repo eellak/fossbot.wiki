@@ -7,7 +7,7 @@ The goal of the project was to extend the low-cost DIY robot kit for educators a
 # Printing and assembly instructions
 [Here ](https://github.com/eellak/fossbot/blob/master/electronics_instructions/draft_instructions.pdf) you can find the original version of instructions of how to print and assemble the DIY robot kit 
 
-# Tasks that I completed during GSoC 
+# How did I contribute to the project during GSoC 
 - Update of the Core library (Backend code) for controlling the robot with respect to new sensors
 - Updates of the flask server for remote control of the robot using Sockets
 - Front-end implementation, integrating Blockly and control and parameterization panel 
