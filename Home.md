@@ -4,7 +4,11 @@ The goal of the project was to extend the low-cost DIY robot kit for educators a
 
 ![front_pen](https://user-images.githubusercontent.com/58575584/188738544-827943f9-5f4c-4dd3-a562-ce9d6b245d55.png)
 
-
+# Tasks that I completed during GSoC 
+- Update of the Core library (Backend code) for controlling the robot with respect to new sensors
+- Updates of the flask server for remote control of the robot using Sockets
+- Front-end implementation, integrating Blockly and control and parameterization panel 
+- Code and Blocks’ documentation 
 
 **Student**
 - [Eleftheria Papageorgiou](https://github.com/Eleftheria-99)
