@@ -11,6 +11,6 @@ The goal of the project was to extend the low-cost DIY robot kit for educators a
  
 **GSoC Mentors**
 - Iraklis Varlamis
-- Christos Chronis
+- [Christos Chronis](https://github.com/chronis10)
 
 **Organization: Open Technologies Alliance - GFOSS**
