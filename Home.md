@@ -7,7 +7,7 @@ The goal of the project was to extend the low-cost DIY robot kit for educators a
 
 
 **Student**
-- Papageorgiou Eleftheria
+- [Eleftheria Papageorgiou](https://github.com/Eleftheria-99)
  
 **GSoC Mentors**
 - Iraklis Varlamis
