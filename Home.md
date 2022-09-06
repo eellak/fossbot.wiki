@@ -4,7 +4,7 @@ The goal of the project was to extend the low-cost DIY robot kit for educators a
 
 ![front_pen](https://user-images.githubusercontent.com/58575584/188738544-827943f9-5f4c-4dd3-a562-ce9d6b245d55.png)
 
-# Instructions of how to use the DIY Robot Kit 
+# Complete instructions for FossBot - DIY Robot Kit 
 - [Printing and assembly instructions](https://github.com/eellak/fossbot/blob/master/electronics_instructions/draft_instructions.pdf)
 
 
