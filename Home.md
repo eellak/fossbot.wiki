@@ -7,8 +7,9 @@ The goal of the project was to extend the low-cost DIY robot kit for educators a
 # Complete instructions for FossBot - DIY Robot Kit 
 - [Printing and assembly instructions](https://github.com/eellak/fossbot/blob/master/electronics_instructions/draft_instructions.pdf)
 - [Operation Modes](https://github.com/eellak/fossbot/wiki/1.-Blockly-UI)
-- [Backend description](https://github.com/eellak/fossbot/wiki/2.-Backend-description)
-- [Expert users](https://github.com/eellak/fossbot/wiki/Expert-users)
+- [Blockly blocks](https://github.com/eellak/fossbot/wiki/2.-Blockly-Blocks)
+- [Backend description](https://github.com/eellak/fossbot/wiki/3.-Backend-description)
+- [Expert users](https://github.com/eellak/fossbot/wiki/4.-Expert-users)
 
 # How did I contribute to the project during GSoC 
 - Update of the Core library (Backend code) for controlling the robot with respect to new sensors
